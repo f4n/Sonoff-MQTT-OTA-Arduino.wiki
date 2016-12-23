@@ -20,4 +20,4 @@ The following picture will show how to connect a BME270 to the external sensor p
 
 [<img alt="External sensor connector, BME270" src="https://raw.githubusercontent.com/f4n/Sonoff-MQTT-OTA-Arduino/master/media/ExternalConnector.jpg" height="200" />](https://raw.githubusercontent.com/f4n/Sonoff-MQTT-OTA-Arduino/master/media/ExternalConnector.jpg)
 
-
+For I2C Devices (like the BME280 or the BH1750) TIP (GPIO14) is connected to SCL and RING2 (GPIO4) to SDA.
