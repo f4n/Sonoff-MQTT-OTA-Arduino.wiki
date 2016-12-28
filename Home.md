@@ -15,7 +15,7 @@ To use I2C sensors (currently the BMP/BME pressure sensors) on the external sens
 
 Thank you [Thinkerman](http://tinkerman.cat/sonoff-th10-th16-sensors-displays-actuators/) for the inspiration.
 
-## External sensor connector (BMP/BME sensor)
+## External sensor connector (BMP/BME/BH1750 sensor)
 The following picture will show how to connect a BME270 to the external sensor port. SLEEVE is the 3V3 power pin, RING2 GND, RING1 GPIO4 (if connected as described before) and the TIP GPIO14.
 
 [<img alt="External sensor connector, BME270" src="https://raw.githubusercontent.com/f4n/Sonoff-MQTT-OTA-Arduino/master/media/ExternalConnector.jpg" height="200" />](https://raw.githubusercontent.com/f4n/Sonoff-MQTT-OTA-Arduino/master/media/ExternalConnector.jpg)
